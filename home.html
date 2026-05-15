@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-box">
+        
+        <form action="">
+            <h2>Log In</h2>
+
+            <div class="input-group">
+                 <input type="text" name="username" required />
+            <label for="username">Username</label>
+            </div>
+            <div class="input-group">
+                <input type="password" name="password" required />
+            <label for="password">Password</label>
+            </div>
+           
+            <div class="frgt-pswd"><a href="">Forgot Password?</a></div>
+
+            <input id="login-btn" type="button" value="Login"/>
+            <div class="signup-link">
+                Don't have an account? <span id="signup">Sign Up</span>
+            </div>
+            
+        </form>
+    </div>
+
+
+    <div class="signup-box">
+        
+        <form action="">
+            <h2>Sign Up</h2>
+
+            <div class="input-group">
+                 <input type="text" name="username" required />
+            <label for="username">Username</label>
+            </div>
+            <div class="input-group">
+                 <input type="email" name="email" required />
+            <label for="email">Email</label>
+            </div>
+            <div class="input-group">
+                <input type="password" name="password" required />
+            <label for="password">Password</label>
+            </div>
+           
+
+            <input id="signup-btn" type="button" value="Sign Up"/>
+            <div class="login-link">
+                Already have an account? <span id="login">Login</span>
+            </div>
+            
+        </form>
+    </div>
+    
+<script src="script.js"></script>
+</body>
+</html>
